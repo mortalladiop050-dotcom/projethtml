@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau</title>
+</head>
+<body>
+    <table border="" align="center">
+        <tr>
+            <th>Jour</th>
+            <th>Lundi</th>
+            <th>Mardi</th>
+            <th>Mercredi</th>
+            <th>Jeudi</th>
+            <th>Vendredi</th>
+        </tr>
+        <tr>
+            <td>9h-12h</td>
+            <td rowspan="2">Projet fil rouge</td>
+            <td>Cours</td>
+            <td>Cours</td>
+            <td>Cours</td>
+            <td>Cours</td>
+        </tr>
+        <tr>
+           <td>12h13h</td>
+           <td colspan="4">Pause déjeuner</td>
+        </tr>
+    </table>
+
+    <br>
+    <br>
+    
+    <table border="">
+        <tr>
+            <th>Jour</th>
+            <th>Lundi</th>
+            <th>Mardi</th>
+            <th>Mercredi</th>
+            <th>Jeudi</th>
+            <th>Vendredi</th>
+        </tr>
+        <tr>
+            <td>9h-13h</td>
+            <td>Cours</td>
+            <td rowspan="2"></td>
+            <td></td>
+            <td rowspan="2"></td>
+            <td>Cours</td>
+        </tr>
+        <tr>
+            <td>14h-17h</td>
+            <td></td>
+            <td>Cours</td>
+            <td></td>
+        </tr>
+    </table>
+</body>
+</html>
+
+<br>
+<br>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="">
+        <tr>
+            <th width="200">Prenom</th>
+            <th>Nom</th>
+            <th>Age</th>
+        </tr>
+        <tr>
+            <td>Binetou</td>
+            <td>Ndiaye</td>
+            <td>34</td>
+        </tr>
+        <tr>
+            <td>Fatou</td>
+            <td>Niang</td>
+            <td>12</td>
+        </tr>
+        <tr>
+            <td>Lamine</td>
+            <td>Ndiaye</td>
+            <td>25</td>
+        </tr>
+    </table>
+
+    <br>
+    <br>
+
+    <table border="">
+        <!-- premiere ligne -->
+        <tr>
+            <td>Vert</td>
+            <td bgcolor="yellow">Jaune</td>
+            <td>Orange</td>
+            <td>Noir</td>
+        </tr>
+        <!-- deuxieme ligne -->
+        <tr>
+            <td rowspan="2">Marron</td>
+            <td colspan="3" align="center">Bleu</td>
+        </tr>
+        <!-- troisieme ligne -->
+        <tr>
+            <td>Violet</td>
+            <td colspan="2" align="center" bgcolor="pink">Rose</td>
+        </tr>
+    </table>
+</body>
+</html>
+<!-- Horizontalement (colonnes) → colspan
+Verticalement (lignes) → rowspan
+Ces attributs se placent sur <td> ou <th>, pas sur <table> ni <tr>. -->

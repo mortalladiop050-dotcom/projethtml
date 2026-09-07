@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset>
+        <legend>Formulaire d'inscription</legend>
+
+        <form action="">
+            <label for="">prenom</label>
+            <input type="text" required minlength="2" maxlength="10" placeholder="Veuillez saisir votre prenom">
+            <br>
+            <label for="">Prix</label>
+            <input type="number" step="0.01" min="0" value="0" max="10">
+            <br>
+            <label for="">sexe</label><br>
+            M <input type="radio" name="sexe">
+            F <input type="radio" name="sexe" checked>
+            <br>
+            <label for="">Langues</label><br>
+            Fr <input type="checkbox" >
+            En <input type="checkbox" >
+            Es <input type="checkbox" >
+            Wo <input type="checkbox" checked>
+            <br>
+            <label for="">Date de naissance</label>
+            <input type="date">
+            <br>
+            <label for="">Heure de démarrage</label>
+            <input type="time" >
+            <br>
+            <label for="">Date & heure</label>
+            <input type="datetime-local">
+            <br>
+            <label for="">Mois</label>
+            <input type="month">
+            <br>
+            <label for="">Semaine</label>
+            <input type="week">
+            <br>
+            <label for="">Pays</label>
+            <select name="" id="">
+                <option value="">Veuillez selection votre pays</option>
+                <option value="">Mali</option>
+                <option value="" selected>Sénégal</option>
+                <option value="">Gambie</option>
+                <option value="">Maroc</option>
+            </select>
+            <br>
+            <label for="">email</label>
+            <input type="email" name="" id="">
+            <br>
+            <label for="">Mot de passe</label>
+            <input type="password">
+            <br>
+            <label for="">Couleur</label>
+            <input type="color">
+            <br>
+            <label for="">Image de profil</label>
+            <input type="file">
+            <br>
+            <label for="">Plage</label>
+            <input type="range">
+            <br>
+            <label for="">Message</label><br>
+            <textarea name="" id="" rows="10" cols="20"></textarea>
+            <br>
+            <input type="submit" value="S'inscrire">
+            <button type="reset" >Annuler</button>
+        
+        </form>
+    </fieldset>
+</body>
+</html>
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire de commande</title>
+</head>
+<body>
+    <h1>Commande de mon produit</h1>
+    <form action="" method="post">
+        <fieldset>
+            <legend>Informations personnelles</legend>
+
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="nom" required>
+           
+            <label for="email">Adresse email</label>
+            <input type="email" id="email" name="email" placeholder="Entrez adresse email">
+             
+            <label for="telephone">Téléphone</label>
+            <input type="tel" id="telephone" name="telephone">        
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Détails de la commande</legend>
+                <div>
+                    <label for="date-livraison">Date de livraison souhaitéé</label>
+                    <input type="date" id="date-livraison" name="date-livraison">
+                </div>
+            <fieldset>
+                <legend>Mode de livraison</legend>
+                <div>
+                    <input type="radio" id="domicile" name="livraison">
+                    <label for="domicile">À domicile</label>
+                </div>
+                <div>
+                    <input type="radio" id="relais"name="livraison" >
+                    <label for="relais">Point relais</label>
+                </div>
+                <div>
+                    <input type="radio" id="retrait" name="livraison">
+                    <label for="retrait">Retrait en magasin</label>
+                </div>
+            </fieldset>
+            <br>
+            <div>
+                <label for="ville">Ville</label>
+                <select name="ville" id="ville">
+                    <option value="Dakar">Dakar</option>
+                    <option value="Thiès">Thiès</option>
+                    <option value="Saint-Louis">Saint-Louis</option>
+                    <option value="Ziguinchor">Ziguinchor</option>
+                </select>
+            </div>
+            <br>
+            <div>
+                <label for="quantité">Quantité</label>
+                <input type="number" id="quantité" name="quantité" min="1" value="1">
+            </div>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Préférences</legend>
+            <div>
+                <input type="checkbox" id="emballage-cadeau" name="Préférences">
+                <label for="emballage-cadeau">Emballage cadeau</label>
+            </div>
+            <div>
+                <input type="checkbox" id="embalage-eco" name="Préférences">
+                <label for="emballage-eco">Emballage écologique</label>
+            </div>
+            <div>
+                <input type="checkbox" id="newsletter" name="Préférences">
+                <label for="newsletter">S'inscrire à la newsletter</label>
+            </div>
+        </fieldset>
+
+        <div>
+            <label for="message">Message (optionnel)</label><br>
+            <textarea id="message" rows="5" cols="40"></textarea>
+        </div>
+
+        <div>
+            <button type="submit">Envoyer la commande</button>
+        </div>    
+    </form>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+</head>
+<body>
+
+    <header>
+        <h1 align="center" >Shoes Shop</h1>
+        <p align="center"> <big>Bienvenue dans notre boutique de chaussures</big></p>
+    </header>
+
+     <nav text align="center">
+        <a href="index.html">Acceuil</a>
+        &nbsp;&nbsp;&nbsp;
+        <a href="Apropos.html">À propos</a>
+        &nbsp;&nbsp;&nbsp;
+        <a href="Contact.html">Contact</a>
+    </nav>
+
+    <main>
+        <h2>Contactez-nous</h2>
+
+        <p>
+            Vous souhaitez commander une paire de chaussures ? 
+            Remplissez le Formulaire ci-dessous.
+        </p>
+
+        <h3>Commander un paire de chaussures</h3>
+
+        <form action="">
+            <fieldset>
+                <legend>Informations personnelles</legend>
+
+                <label for="nom">Nom complet</label>
+                <input type="text" name="nom" id="nom" required>
+
+                <label for="email">Adresse email</label>
+                <input type="mail" name="email" id="email">
+
+                <label for="telephone">Téléphone</label>
+                <input type="tel" name="telephone" id="telephone">
+            </fieldset>
+            <br><br>
+
+            <fieldset>
+                    <legend>Détail de la commande</legend>
+                    <div>
+                        <label for="date-livraison">Date de livraison souhaitéé</label>
+                        <input type="date" id="date-livraison" name="date-livraison">
+                    </div>
+                <fieldset>
+                    <legend>Mode de livraison</legend>
+                    <div>
+                        <input type="radio" id="domicile" name="livraison">
+                        <label for="domicile">À domicile</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="relais"name="livraison" >
+                        <label for="relais">Point relais</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="retrait" name="livraison">
+                        <label for="retrait">Retrait en magasin</label>
+                    </div>
+                </fieldset>
+                <br>
+                <div>
+                   <label for="ville">Ville</label>
+                    <select name="ville" id="ville">
+                        <option value="Dakar">Dakar</option>
+                        <option value="Thiès">Thiès</option>
+                        <option value="Saint-Louis">Saint-Louis</option>
+                        <option value="Ziguinchor">Ziguinchor</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                    <label for="quantité">Quantité</label>
+                    <input type="number" id="quantité" name="quantité" min="1" value="1">
+                </div>
+            </fieldset>    
+
+            <br><br>
+            <fieldset>
+                <legend>Choix de la chaussure</legend>
+
+                <label for="chaussure"></label>
+                <select name="chaussure" id="chaussure">
+                    <option>Baskets</option>
+                    <option>Chaussures classiques</option>
+                    <option>Chaussures de sport</option>
+                </select>
+            </fieldset>
+
+            <br><br>
+            <label for="message">Message</label><br>
+            <textarea name="Message" id="message" rows="10" cols="30"></textarea>
+            <br>
+            <input type="submit" value="S'inscrire">&nbsp;
+            <button type="reset" >Annuler</button>
+        </form>
+    </main>
+
+    <footer>
+        <p text align="center">&copy; 2026 Mon site - Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
