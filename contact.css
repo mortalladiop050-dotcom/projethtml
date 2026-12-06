@@ -1,0 +1,186 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+  margin: 0px;
+  padding: 0px;
+}
+
+/* Menu de navigation */
+header {
+  background-color: #171717;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 20px;
+  border-radius: 15px;
+}
+#logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  transition: 0.9s;
+}
+#logo:hover {
+  box-shadow: 3px 3px 5px orange,-3px -3px 5px orange;
+  transform: rotate(-15deg);
+  color: orange;
+  text-shadow: 2px 2px 5px orange;
+  cursor: pointer;
+}
+nav ul {
+  display: flex;
+  gap: 50px;
+  list-style-type: none;
+}
+nav li a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: bold;
+}
+
+li a:hover {
+  color: #f4a261;
+}
+.contact {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* TITRE */
+
+.contact h1 {
+    text-align: center;
+    font-size: 35px;
+    color: #171717;
+    margin-bottom: 15px;
+}
+
+/* INTRODUCTION */
+
+.contact .intro {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+/* FORMULAIRE */
+
+.contact form {
+    width: 100%;
+}
+
+/* FIELDSET */
+
+.contact fieldset {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 22px;
+}
+
+.contact legend {
+    color: #e58a24;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+/* LABELS */
+
+.contact label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 7px;
+    color: #333;
+    font-weight: bold;
+}
+
+/* CHAMPS */
+
+.contact input:not([type="radio"]),
+.contact select,
+.contact textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+/* FOCUS */
+
+.contact input:focus,
+.contact select:focus,
+.contact textarea:focus {
+    border-color: #f4a261;
+}
+
+/* MODE DE LIVRAISON */
+
+.contact .sous-titre {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.contact .radio {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.contact .radio input {
+    accent-color: #f4a261;
+}
+
+.contact .radio label {
+    margin: 0;
+    font-weight: normal;
+}
+
+/* BOUTONS */
+
+.contact .boutons {
+    text-align: center;
+}
+
+.contact button {
+    background-color: #171717;
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.contact button:hover {
+    background-color: #f4a261;
+    color: #171717;
+}
+
+.contact button.annuler {
+    background-color: #ddd;
+    color: #333;
+}
+
+.contact button.annuler:hover {
+    background-color: #bbb;
+}
+/* Pied de page */
+footer {
+  background-color: #171717;
+  color: white;
+  text-align: center;
+  padding: 7px;
+}
+

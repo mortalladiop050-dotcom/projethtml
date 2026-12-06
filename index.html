@@ -4,40 +4,52 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Acceuil</title>
+    <link rel="stylesheet" href="styleindex.css">
 </head>
 <body>
     <header>
-        <h1 align="center" >Shoes Shop</h1>
-        <p align="center"><big>Bienvenue dans notre boutique de chaussures</big></p>
+        <div id="logo">Shoes Shop</div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Acceuil</li></a>
+                <li><a href="Apropos.html">À propos</li></a>
+                <li><a href="Contact.html">Contact</li></a>
+            </ul>
+        </nav>    
+
     </header>
 
-    <nav text align="center">
-        <a href="index.html">Acceuil</a>
-        &nbsp;&nbsp;&nbsp;
-        <a href="Apropos.html">À propos</a>
-        &nbsp;&nbsp;&nbsp;
-        <a href="Contact.html">Contact</a>
-    </nav>
+    <section>
+        
+        <div class="contenu-accueil"> 
+            <span class="petit-titre">BIENVENUE DANS NOTRE BOUTIQUE</span> 
 
-    <main>
-        <h2><marquee behavior="" direction="left">Bienvenue chez Shoes Shop</marquee></h2>
+            <h1>Shoes <span>Shop</span></h1> 
 
-        <p>
-            <big>Découvrez notre collection de chaussures 
-            pour homme et femmes.</big>
-        </p>
+            <h2>Le style commence à vos pieds !</h2> 
 
-        <img src="Projet html/img/1.jpg" width="300" heigh="" alt="">
-        <img src="Projet html/img/2.jpg" width="300" height="" alt="">
-        <img src="Projet html/img/3.jpg" width="300" height="380"  alt="">
-        <img src="Projet html/img/4.jpg" width="300" height="380" alt="">
-        <img src="Projet html/img/5.jpg" width="300" height="" alt="">
-        <video src="Projet html/img/video1.mp4"  width="300"  height="400" controls loop muted autoplay></video>
-        <video src="Projet html/img/video2.mp4"  width="300"  height="400" controls loop muted autoplay></video>
-        <video src="Projet html/img/video3.MP4"  width="300"  height="400" controls loop muted autoplay></video>
+            <p> 
+                Découvrez notre univers de chaussures pour homme et femme. 
+                Des modèles tendance, élégants et confortables pour 
+                accompagner chacun de vos pas. 
+            </p> 
+
+            <a href="album.pdf" target="_blank" class="bouton">Découvrir notre collection</a> 
+        </div>
 
 
-        <h2>Nos services</h2>
+        <img src="images/1.jpg" width="300" heigh="" alt="">
+        <img src="images/2.jpg" width="300" height="" alt="">
+        <img src="images/3.jpg" width="300" height="380"  alt="">
+        <img src="images/4.jpg" width="300" height="380" alt="">
+        <img src="images/5.jpg" width="300" height="" alt="">
+        <video src="images/video1.mp4"  width="300"  height="400" controls loop muted autoplay></video>
+        <video src="images/video2.mp4"  width="300"  height="400" controls loop muted autoplay></video>
+        <video src="images/video3.MP4"  width="300"  height="400" controls loop muted autoplay></video>
+
+
+        <h3>Nos services</h3>
 
         <ul>
             <li>Vente de chaussures</li>
@@ -46,13 +58,13 @@
         </ul>
 
         <h3>Nos aventages</h3>
-        <ol>
+        <ul>
             <li>Chaussures de qualité</li>
             <li>Prix accessibles</li>
             <li>Plusieurs modèles disponibles</li>
-        </ol>
+        </ul>
 
-        <h3 text align="center">Nos types de chaussures</h3>
+        <h3>Nos types de chaussures</h3>
 
         <dl>
             <dt><b>Baskets</b></dt>
@@ -65,10 +77,10 @@
             <dd>chaussuresouverts et légères pour les journées chaudes.</dd>
         </dl>
 
-    </main>
+    </section>
 
     <footer>
-        <p text align="center">&copy; 2026 Mon site - Tous droits réservés.</p>
+        <p> Mon site - Tous droits réservés.</p>
     </footer>
 </body>
 </html>
